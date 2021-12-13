@@ -1,4 +1,4 @@
 # SBBTracker Wiki
 
 ## General
-* FAQ
+* [FAQ](https://github.com/SBBTracker/SBBTracker/wiki/FAQ)
