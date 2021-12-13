@@ -1,0 +1,4 @@
+# SBBTracker Wiki
+
+## General
+* FAQ
