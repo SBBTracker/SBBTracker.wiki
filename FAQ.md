@@ -1,0 +1,5 @@
+* Are the Storybook Brawl devs ok with this? 
+   Yes, this is confirmed in the FAQ in the official SBB discord
+* How do I enable to overlay?
+  Settings icon -> Overlay -> Enable Overlay
+  This only works for Borderless Window at the moment
