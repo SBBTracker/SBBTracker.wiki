@@ -18,3 +18,4 @@ Right - 0
 Bottom - 15
 (This gets rid of the weird corners)
 
+Once everything is setup, you can resize and move it to your liking. To reset scores, simply hit the reset button in the Streaming settings tab.
