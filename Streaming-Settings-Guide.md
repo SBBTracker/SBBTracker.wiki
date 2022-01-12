@@ -19,3 +19,6 @@ To use this window in OBS do the following:
 (This gets rid of the weird corners)
 
 Once everything is setup, you can resize and move it to your liking. To reset scores, simply hit the reset button in the Streaming settings tab.
+
+# Capturable Overlay
+The capturable overlay window is a copy of the overlay that appears behind your windows and like the scores window can be captured by OBS. Use a similar process as above to create a chroma key filter to remove the colored background (unlike the scores window you can choose a different color should you see it fit).
