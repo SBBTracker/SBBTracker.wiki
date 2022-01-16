@@ -3,4 +3,4 @@
 ### How do I enable the overlay?
 * Settings icon -> Overlay -> Enable Overlay
 
-  This only works for Borderless Window at the moment
+  This only works for Windowed and Borderless Windowed mode.
