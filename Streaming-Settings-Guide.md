@@ -22,3 +22,5 @@ Once everything is setup, you can resize and move it to your liking. To reset sc
 
 # Capturable Overlay
 The capturable overlay window is a copy of the overlay that appears behind your windows and like the scores window can be captured by OBS. Use a similar process as above to create a chroma key filter to remove the colored background (unlike the scores window you can choose a different color should you see it fit).
+
+If you would like the capturable overlay to be transparent, try adjusting the opacity setting on the chroma key filter.
